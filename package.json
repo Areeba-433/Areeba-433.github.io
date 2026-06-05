@@ -1,0 +1,17 @@
+{
+  "name": "areeba-mumtaz-portfolio",
+  "version": "1.0.0",
+  "description": "Personal portfolio website for Areeba Mumtaz Minhas",
+  "scripts": {
+    "dev": "npx http-server -p 3000"
+  },
+  "keywords": [
+    "portfolio",
+    "cv",
+    "developer",
+    "ai-ml",
+    "full-stack"
+  ],
+  "author": "Areeba Mumtaz Minhas",
+  "license": "ISC"
+}
