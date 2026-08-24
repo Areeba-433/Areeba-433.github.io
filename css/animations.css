@@ -209,6 +209,14 @@
     }
 }
 
+/* Float Glow */
+@keyframes floatGlow {
+    0%   { box-shadow: 0 0 8px rgba(123, 47, 247, 0.2); }
+    50%  { box-shadow: 0 0 20px rgba(123, 47, 247, 0.5); }
+    100% { box-shadow: 0 0 8px rgba(123, 47, 247, 0.2); }
+}
+
+
 /* Gentle pulse */
 @keyframes pulseGentle {
     0% { transform: scale(1); box-shadow: var(--shadow-sm); }
